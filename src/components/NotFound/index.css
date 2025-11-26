@@ -1,0 +1,25 @@
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+
+.not-found-img {
+  width: 400px;
+}
+
+.headiing {
+  font-family: 'Roboto';
+  font-size: 42px;
+  color: #5a7184;
+  font-weight: 800;
+}
+
+.para {
+  font-family: 'Roboto';
+  font-size: 22px;
+  color: #c3cad9;
+  font-weight: 100;
+}
